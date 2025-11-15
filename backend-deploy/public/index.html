@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>RFID - Painel</title>
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="container">
+<h1>🎟️ Painel RFID - Evento</h1>
+
+<section class="card">
+    <div class="info">
+        <div class="label">UID</div>
+        <div id="uid">—</div>
+    </div>
+    <div class="info">
+        <div class="label">Nome</div>
+        <div id="name">—</div>
+    </div>
+    <div class="info">
+        <div class="label">Sala</div>
+        <div id="room">—</div>
+    </div>
+    <div class="info">
+        <div class="label">Detectado em</div>
+        <div id="time">—</div>
+    </div>
+</section>
+
+<section class="controls">
+    <button id="refresh">Atualizar</button>
+    <button id="historyBtn">Ver histórico</button>
+</section>
+
+<section id="history" class="history"></section>
+</main>
+
+<script src="meuArquivo.js"></script>
+</body>
+</html>

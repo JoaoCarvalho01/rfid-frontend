@@ -1,0 +1,60 @@
+:root{--bg:#0f172a;--card:#0b1220;--accent:#00b4ff}
+*{box-sizing:border-box}
+
+body{
+  font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(180deg,var(--bg),#071122);
+  color:#e6eef6;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center
+}
+
+.container{
+  width:420px;
+  padding:24px
+}
+h1{
+  text-align:center;
+  margin-bottom:18px
+}
+
+.card{
+  background:rgba(255,255,255,0.03);
+  padding:16px;
+  border-radius:12px;
+  margin-bottom:12px}
+.info{display:flex;
+  justify-content:space-between;
+  padding:8px;
+  border-bottom:1px dashed rgba(255,255,255,0.03)
+}
+
+.label{
+  color:rgba(255,255,255,0.6);
+  font-size:13px
+}
+#uid,#name,#room,#time{
+  font-weight:600
+}
+.controls{
+  display:flex;
+  gap:8px;
+  justify-content:center
+}
+button{
+  padding:8px 12px;
+  border-radius:8px;
+  border:0;
+  cursor:pointer;
+  background:var(--accent);
+  color:#021127
+}
+.history{
+  margin-top:12px;
+  background:rgba(255,255,255,0.02);
+  padding:8px;
+  border-radius:8px;
+  max-height:180px;
+  overflow:auto
+}
